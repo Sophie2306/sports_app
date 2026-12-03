@@ -1,6 +1,6 @@
 /* Service Worker: Die App-Dateien liegen nach dem ersten Besuch im Cache,
    damit die App auch ohne Internet startet. Bei Änderungen die Versionsnummer erhöhen. */
-const CACHE = 'taeglich-beweglich-v3';
+const CACHE = 'taeglich-beweglich-v10-no-checkin';
 const FILES = [
   './',
   './index.html',
