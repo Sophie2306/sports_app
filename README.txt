@@ -30,3 +30,8 @@ Trainingsmusik startet beim Training automatisch (deaktivierbar). Drei lokal syn
 
 UPDATE OHNE CHECK-IN
 Der tägliche Check-in samt Empfehlungen und Verlauf wurde entfernt. Alte Sicherungen bleiben importierbar; Check-in-Daten werden nicht mehr übernommen oder exportiert. Alle übrigen Daten bleiben beim Update am gleichen Webserver-Pfad erhalten, sofern der Browser-Speicher erhalten bleibt.
+
+
+IPHONE-MUSIK-UPDATE
+Die drei ursprünglichen Beats sind jetzt als MP3 direkt in index.html eingebettet. Die Wiedergabe wird synchron beim Tippen auf Trainingsstart oder Hörprobe ausgelöst; keine OfflineAudioContext-Berechnung auf dem Handy. Auf iPhone/iPad wird die Musiklautstärke über die Gerätetasten geregelt; Ansagen und Signaltöne schalten die Musik kurz stumm statt sie über einen Software-Lautstärkeregler abzusenken. Bei unterbrochener Wiedergabe kann über Musik starten erneut freigegeben werden. Nach dem Update index.html UND sw.js hochladen und die App einmal online öffnen. Der Service-Worker-Cache wurde versioniert. Die Trainingsdaten bleiben unangetastet.
+Test des iPhone-Updates: JavaScript und Service Worker syntaktisch geprüft; native MP3-Wiedergabe aller drei Stile und Start, Pause, Fortsetzen, Musik an/aus, Abbruch in Chromium mit Desktop- und iPhone-Geräteprofil erfolgreich. Kein Test auf echtem iPhone/Safari; Offline-Cache-Installation in der Testumgebung nicht geprüft.
